@@ -285,7 +285,7 @@ pipeline:
                       identifier: Build
                       spec:
                         connectorRef: Plugins_Docker_Hub_Connector
-                        image: golang:1.26.10
+                        image: golang:1.22
                         shell: Sh
                         command: |-
                           # force go modules
@@ -555,7 +555,7 @@ pipeline:
                       identifier: Build
                       spec:
                         connectorRef: Plugins_Docker_Hub_Connector
-                        image: golang:1.26.10
+                        image: golang:1.22
                         shell: Sh
                         command: |-
                           # force go modules
