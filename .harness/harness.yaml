@@ -336,7 +336,7 @@ pipeline:
               - windows-vm
         - stage:
             name: HHI Linux AMD64
-            identifier: _Linux_AMD64
+            identifier: hhi_Linux_AMD64
             description: RapidFort hardened artifact-metadata-publisher - linux amd64
             type: CI
             spec:
